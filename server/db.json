@@ -1,0 +1,9 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "token": "admin-token-2026"
+    }
+  ],
+  "devices": []
+}
